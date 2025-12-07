@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | พจน์กฤษฎิ์ วรรณภาส</title>
+    <meta name="description" content="Personal Portfolio of Potkrit Wannapas">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Prompt:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About me</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="btn-contact">CONTACT ME</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Split Design -->
+    <section id="home" class="hero-split">
+        <div class="hero-left">
+            <div class="hero-left-content">
+                <div class="logo-mobile">Portfolio</div>
+                <span class="greeting">Hi, I am</span>
+                <h1 class="name" id="nameToggle">
+                    <span class="name-text">พจน์กฤษฎิ์ วรรณภาส</span>
+                </h1>
+                <p class="title">DIT109</p>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-right-content">
+                <img src="profile.png" alt="พจน์กฤษฎิ์ วรรณภาส" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-dark">
+        <div class="container">
+            <h2 class="section-title white">เกี่ยวกับตัวฉัน</h2>
+
+            <!-- Tab Buttons -->
+            <div class="about-tabs">
+                <button class="about-tab-btn active" data-tab="intro">แนะนำตัว</button>
+                <button class="about-tab-btn" data-tab="education">การศึกษา</button>
+                <button class="about-tab-btn" data-tab="interests">ความสนใจ</button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="about-tab-content">
+                <!--แนะนำตัว -->
+                <div class="tab-section active" id="intro">
+                    <h3>แนะนำตัว</h3>
+                    <div class="intro-container">
+                        <div class="intro-image">
+                            <img src="intro-photo.jpg" alt="พจน์กฤษฎิ์ วรรณภาส" class="intro-profile-img">
+                        </div>
+                        <div class="info-list">
+                            <p><strong>ชื่อ:</strong> พจน์กฤษฎิ์ วรรณภาส</p>
+                            <p><strong>อายุ:</strong> 20 ปี</p>
+                            <p><strong>เกิดวันที่:</strong> 23 กันยายน 2548</p>
+                            <p><strong>กำลังศึกษาที่:</strong> มหาวิทยาลัยรังสิต</p>
+                            <p><strong>คณะ:</strong> วิทยาลัยนวัตกรรมดิจิทัลเทคโนโลยี</p>
+                            <p><strong>สาขา:</strong> นวัตกรรมดิจิทัล</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- การศึกษา -->
+                <div class="tab-section" id="education">
+                    <h3>การศึกษา</h3>
+
+                    <div class="education-item">
+                        <h4>🎓 อนุบาลศึกษา</h4>
+                        <p class="school-name">โรงเรียนอนุบาลพุทธรักษา</p>
+                        <p class="education-detail">ระดับชั้น: อ.1-3</p>
+                        <p class="education-detail">ปีที่จบ: 2553</p>
+                    </div>
+
+                    <div class="education-item">
+                        <h4>🎓 ประถมศึกษา</h4>
+                        <p class="school-name">โรงเรียนวัดเทียนถวาย</p>
+                        <p class="education-detail">ระดับชั้น: ป.1-6</p>
+                        <p class="education-detail">ปีที่จบ: 2559</p>
+                    </div>
+
+                    <div class="education-item">
+                        <h4>🎓 มัธยมศึกษาตอนต้น</h4>
+                        <p class="school-name">โรงเรียนนวมินทราชินูทิศ หอวัง นนทบุรี</p>
+                        <p class="education-detail">ระดับชั้น: ม.1-3</p>
+                        <p class="education-detail">สายการเรียน: สามัญ (Intensive English Program)</p>
+                        <p class="education-detail">ปีที่จบ: 2563</p>
+                    </div>
+
+                    <div class="education-item">
+                        <h4>🎓 มัธยมศึกษาตอนปลาย</h4>
+                        <p class="school-name">โรงเรียนนวมินทราชินูทิศ หอวัง นนทบุรี</p>
+                        <p class="education-detail">ระดับชั้น: ม.4-6</p>
+                        <p class="education-detail">สายการเรียน: ศิลป์ภาษาจีน (Intensive Chinese Program)</p>
+                        <p class="education-detail">ปีที่จบ: 2565</p>
+                    </div>
+
+                    <div class="education-item current">
+                        <h4>🎓 ปริญญาตรี (กำลังศึกษา)</h4>
+                        <p class="school-name">มหาวิทยาลัยรังสิต</p>
+                        <p class="education-detail">คณะ: วิทยาลัยนวัตกรรมดิจิทัลเทคโนโลยี</p>
+                        <p class="education-detail">สาขา: นวัตกรรมดิจิทัล</p>
+                    </div>
+                </div>
+
+                <!-- ความสนใจ -->
+                <div class="tab-section" id="interests">
+                    <h3>ความสนใจ</h3>
+
+                    <div class="interest-item">
+                        <div class="interest-header">
+                            <span class="interest-name">UX/UI Design</span>
+                            <span class="interest-percentage">10%</span>
+                        </div>
+                        <div class="interest-bar">
+                            <div class="interest-fill" style="width: 10%"></div>
+                        </div>
+                    </div>
+
+                    <div class="interest-item">
+                        <div class="interest-header">
+                            <span class="interest-name">Internet of Things (IoT)</span>
+                            <span class="interest-percentage">40%</span>
+                        </div>
+                        <div class="interest-bar">
+                            <div class="interest-fill" style="width: 40%"></div>
+                        </div>
+                    </div>
+
+                    <div class="interest-item">
+                        <div class="interest-header">
+                            <span class="interest-name">Web Developer</span>
+                            <span class="interest-percentage">30%</span>
+                        </div>
+                        <div class="interest-bar">
+                            <div class="interest-fill" style="width: 30%"></div>
+                        </div>
+                    </div>
+
+                    <div class="interest-item">
+                        <div class="interest-header">
+                            <span class="interest-name">Cyber Security</span>
+                            <span class="interest-percentage">20%</span>
+                        </div>
+                        <div class="interest-bar">
+                            <div class="interest-fill" style="width: 20%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section-dark">
+        <div class="container">
+            <h2 class="section-title white">กิจกรรมร่วม</h2>
+            <div class="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <article class="portfolio-card" data-portfolio="1">
+                    <div class="portfolio-image">
+                        <img src="portfolio1.jpg" alt="เข้าร่วมงาน Line Developer" class="portfolio-img">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>เข้าร่วมงาน Line Developer</h3>
+                        <p>คลิกเพื่อดูรายละเอียดเพิ่มเติม</p>
+                    </div>
+                </article>
+
+                <!-- Portfolio Item 2 -->
+                <article class="portfolio-card" data-portfolio="2">
+                    <div class="portfolio-image">
+                        <img src="portfolio2.jpg" alt="กิจกรรม Open house" class="portfolio-img">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>กิจกรรม Open house</h3>
+                        <p>คลิกเพื่อดูรายละเอียดเพิ่มเติม</p>
+                    </div>
+                </article>
+
+                <!-- Portfolio Item 3 -->
+                <article class="portfolio-card" data-portfolio="3">
+                    <div class="portfolio-image">
+                        <img src="portfolio3.jpg"
+                            alt="เข้าร่วมการแข่ง AIS 5G eSports OPEN Thailand 2022 : Pokémon UNITE"
+                            class="portfolio-img">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>เข้าร่วมการแข่ง AIS 5G eSports OPEN Thailand 2022 : Pokémon UNITE</h3>
+                        <p>คลิกเพื่อดูรายละเอียดเพิ่มเติม</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="section-light">
+        <div class="container">
+            <h2 class="section-title">งานอดิเรก</h2>
+            <div class="hobbies-grid">
+                <!-- Hobby 1 -->
+                <article class="hobby-card">
+                    <div class="hobby-icon gradient-orange">
+                        <i class="fa-solid fa-gamepad fa-3x"></i>
+                    </div>
+                    <h3>เล่นเกม</h3>
+                    <p>ชอบเล่นเกมแนว MOBA และ Strategy</p>
+                </article>
+
+                <!-- Hobby 2 -->
+                <article class="hobby-card">
+                    <div class="hobby-icon gradient-teal">
+                        <i class="fa-solid fa-utensils fa-3x"></i>
+                    </div>
+                    <h3>ทำอาหาร</h3>
+                    <p>สนุกกับการทำอาหารและทดลองเมนูใหม่ๆ</p>
+                </article>
+
+                <!-- Hobby 3 -->
+                <article class="hobby-card">
+                    <div class="hobby-icon gradient-pastel">
+                        <i class="fa-solid fa-book-open fa-3x"></i>
+                    </div>
+                    <h3>อ่านมังงะ</h3>
+                    <p>ชอบอ่านมังงะหลากหลายแนว</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-dark">
+        <div class="container">
+            <h2 class="section-title white">ติดต่อ</h2>
+            <p class="contact-subtitle">ทำความรู้จักกันดีกว่า, ดูผลงานหรือทักทายเพียงแค่กดข้อความหาฉันก็ได้
+                สามารถติดต่อผ่านช่องทางด้านล่างนี้</p>
+
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">อีเมล:</span>
+                            <a href="mailto:Photkrit@gmail.com" class="contact-link">Photkrit@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">โทร:</span>
+                            <a href="tel:0809355415" class="contact-link">0809355415</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Instagram:</span>
+                            <a href="https://instagram.com/I3oyblackcat_23" target="_blank"
+                                class="contact-link">I3oyblackcat_23</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-discord"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Discord:</span>
+                            <span class="contact-link">i3oyblackcat</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="ชื่อของคุณ" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="อีเมลของคุณ" class="form-input" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="ข้อความของคุณ..." class="form-textarea" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">ส่งข้อความ (Demo)</button>
+                        <p class="form-note">* ฟอร์มนี้เป็นส่วนทดสอบ สามารถติดต่อผ่าน backend หรือส่งผ่านอีเมลได้เลย</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Portfolio. พจน์กฤษฎิ์ วรรณภาส</p>
+        </div>
+    </footer>
+
+    <!-- About Me Modal -->
+    <div id="aboutModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>เกี่ยวกับตัวฉัน</h2>
+            <div class="modal-body">
+                <div class="modal-image-section">
+                    <img src="" alt="Profile" id="aboutModalImage" class="modal-profile-img">
+                    <p class="image-caption">คุณสามารถเพิ่มรูปภาพของคุณที่นี่</p>
+                </div>
+                <div class="modal-text-section">
+                    <h3>ประวัติส่วนตัว</h3>
+                    <p>สวัสดีครับ! ผมชื่อ พจน์กฤษฎิ์ วรรณภาส นักศึกษาสาขาเทคโนโลยีดิจิทัล DIT109</p>
+
+                    <h3>ความสนใจ</h3>
+                    <p>ผมมีความสนใจในการพัฒนาเว็บไซต์ การเขียนโปรแกรม และการออกแบบ User Interface
+                        ชอบเรียนรู้เทคโนโลยีใหม่ๆ และติดตามแนวโน้มของวงการไอทีอยู่เสมอ</p>
+
+                    <h3>การศึกษา</h3>
+                    <p>กำลังศึกษาด้านเทคโนโลยีดิจิทัล เน้นการพัฒนาเว็บและแอปพลิเคชัน</p>
+
+                    <h3>ทักษะ</h3>
+                    <ul>
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>React, Node.js</li>
+                        <li>Python Programming</li>
+                        <li>UI/UX Design</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolioModal" class="modal">
+        <div class="modal-content modal-large">
+            <span class="modal-close">&times;</span>
+            <h2 id="portfolioModalTitle">ผลงาน</h2>
+            <div class="modal-body-large">
+                <div class="modal-image-container">
+                    <img src="" alt="Portfolio" id="portfolioModalImage" class="modal-portfolio-img">
+                </div>
+                <div class="modal-text-container">
+                    <div id="portfolioModalContent"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
